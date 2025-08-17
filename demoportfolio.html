@@ -1,0 +1,171 @@
+<html>
+<head>
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 5px;
+      font-size: 2rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #444;
+      font-size: 1.8rem;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: #00bcd4;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      section {
+        padding: 20px 15px;
+      }
+
+      h2 {
+        font-size: 1.4rem;
+      }
+
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Amritanshu Shreshth</h1>
+    <p>Beginner Web Developer | HTML & CSS Learner</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Amritanshu, a beginner web developer passionate about learning HTML, CSS, and JavaScript. 
+       I enjoy creating simple and clean designs, and I’m working towards becoming a full-stack developer.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript (Basics)</div>
+      <div class="card">Python (Basics)</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A simple portfolio website built with HTML & CSS.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Page</h3>
+        <p>A basic landing page with responsive design.</p>
+      </div>
+      <div class="card">
+        <h3>Contact Form</h3>
+        <p>A form with basic validation using JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Calculator</h3>
+        <p>A simple working calculator using HTML & CSS (Basics).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="as5342@srmist.edu.in">as5342@srmist.edu.in</a></p>
+    <p>LinkedIn: <a href="www.linkedin.com/in/amritanshu-shreshth">linkedin.com/in/Amritanshu</a></p>
+    <p>GitHub: <a href="https://github.com/Amritanshu-dev">github.com/Amritanshu-dev</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Amritanshu Shreshth | Made with ❤️ and HTML & CSS</p>
+  </footer>
+</body>
+</html>
